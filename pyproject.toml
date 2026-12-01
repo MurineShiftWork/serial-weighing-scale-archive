@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "serial-weighing-scale"
 version = "3.0.0"
 authors = [
-    { name = "Lars B. Rollik", email = "L.B.Rollik@protonmail.com" }
+    { name = "Lars B. Rollik", email = "code@rollik.me" }
 ]
 license = { file = "LICENSE" }
 description = "Deprecated. Use serial-scale-hx711 (Arduino+HX711) or serial-scale-bench (RS-232/USB bench scales) instead."
